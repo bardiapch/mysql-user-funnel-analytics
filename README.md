@@ -110,3 +110,51 @@ All data in `seed_mysql.sql` is **synthetic**, created purely for learning and d
 
    ```sql
    SOURCE schema_mysql.sql;
+
+--------------------------------------------------------------------
+
+📘 Retention & Cohort Analysis (MySQL)
+
+This project expands the analytics environment inside the user_funnel_demo database by introducing retention and cohort-based performance analysis. It simulates how gaming or subscription-based companies measure user engagement over time to understand activation, churn, and long-term value.
+
+🎯 Objective
+
+To analyze how different user cohorts (grouped by signup month) behave over time and measure retention rates across Month 0, Month 1, and Month 2.
+
+🧱 Dataset Overview
+
+Two new tables are created and stored in retention_analysis.sql:
+
+1. users_retention
+
+Contains signup data for each user:
+
+user_id
+
+signup_date
+
+country
+
+acquisition_channel
+
+2. user_activity_retention
+
+Logs monthly activity events (logins, bets, deposits, etc.):
+
+activity_id
+
+user_id
+
+activity_date
+
+activity_type
+
+The dataset includes 3 cohorts:
+
+January 2025
+
+February 2025
+
+March 2025
+
+Each cohort has varied patterns of engagement, churn, and return behaviors.
